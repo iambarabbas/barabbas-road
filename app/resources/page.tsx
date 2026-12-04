@@ -3,6 +3,7 @@ import { Eyebrow } from "@/components/core/Eyebrow";
 import { PaperCard } from "@/components/resources/PaperCard";
 import { BlogCard } from "@/components/resources/BlogCard";
 import rawPosts from "@/data/posts.json";
+import { FEATURED_BOOK } from "@/data/books";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const SITE_URL = "https://barabbas.com";
@@ -65,7 +66,7 @@ export const metadata: Metadata = {
     "Pastoral papers, theological studies, and position papers from Barabbas Road Church — exploring doctrine, Scripture, and everyday Christian living.",
   alternates: { canonical: "https://barabbas.com/resources/" },
   openGraph: {
-    images: [{ url: "/assets/mere-membership-book.jpg", width: 1200, height: 630, alt: "Resources — Barabbas Road Church" }],
+    images: [{ url: "/assets/genesis-so-what-og.jpg", width: 1200, height: 630, alt: "Resources — Barabbas Road Church" }],
   },
 };
 
@@ -317,7 +318,7 @@ export default function ResourcesPage() {
         </div>
       </section>
 
-      {/* ── Featured Book ── */}
+      {/* ── Featured Book (newest in data/books.ts) ── */}
       <section style={{ background: "var(--surface-page)", padding: "var(--section-y) 0", borderBottom: "1px solid var(--border-subtle)" }}>
         <div
           className="brc-container brc-welcome"
@@ -338,7 +339,7 @@ export default function ResourcesPage() {
                 color: "var(--ink-900)",
               }}
             >
-              Mere Membership
+              {FEATURED_BOOK.title}
             </h2>
             <p
               style={{
@@ -351,46 +352,63 @@ export default function ResourcesPage() {
                 margin: "0 0 20px",
               }}
             >
-              Belonging Made Visible Through Baptism and the Lord&apos;s Table
+              {FEATURED_BOOK.subtitle}
+              {FEATURED_BOOK.series ? <><br />{FEATURED_BOOK.series}</> : null}
             </p>
-            <p style={{ fontSize: "17px", lineHeight: 1.75, color: "var(--text-body)", marginBottom: "28px" }}>
-              What does it actually mean to belong to a local church? In{" "}
-              <em>Mere Membership</em>, Pastor Matt Smith argues that Christ already gave
-              His church visible means by which belonging is known — Baptism and the Lord&apos;s
-              Table — and that when these ordinances are allowed to function as Scripture
-              intends, membership becomes something lived rather than managed.
-            </p>
-            <p style={{ fontSize: "15px", color: "var(--text-muted)", marginBottom: "28px", lineHeight: 1.65 }}>
-              Written for pastors, elders, and thoughtful Christians who sense that something
-              essential has been displaced in the life of the local church.
-            </p>
-            <a
-              href="https://www.amazon.com/Mere-Membership-Belonging-Visible-Through/dp/B0GQ6FQT34/"
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                display: "inline-block",
-                background: "var(--ink-900)",
-                color: "var(--white)",
-                fontFamily: "var(--font-display)",
-                fontWeight: 800,
-                fontSize: "15px",
-                letterSpacing: "0.06em",
-                textTransform: "uppercase",
-                padding: "14px 32px",
-                borderRadius: "var(--radius-sm)",
-                textDecoration: "none",
-              }}
-            >
-              Buy on Amazon
-            </a>
+            {FEATURED_BOOK.description.map((para) => (
+              <p key={para.slice(0, 24)} style={{ fontSize: "17px", lineHeight: 1.75, color: "var(--text-body)", marginBottom: "20px" }}>
+                {para}
+              </p>
+            ))}
+            {FEATURED_BOOK.audience && (
+              <p style={{ fontSize: "15px", color: "var(--text-muted)", marginBottom: "28px", lineHeight: 1.65 }}>
+                {FEATURED_BOOK.audience}
+              </p>
+            )}
+            <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "20px" }}>
+              <a
+                href={FEATURED_BOOK.amazonUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: "inline-block",
+                  background: "var(--ink-900)",
+                  color: "var(--white)",
+                  fontFamily: "var(--font-display)",
+                  fontWeight: 800,
+                  fontSize: "15px",
+                  letterSpacing: "0.06em",
+                  textTransform: "uppercase",
+                  padding: "14px 32px",
+                  borderRadius: "var(--radius-sm)",
+                  textDecoration: "none",
+                }}
+              >
+                Buy on Amazon
+              </a>
+              <a
+                href="/books"
+                style={{
+                  fontFamily: "var(--font-semicond)",
+                  fontWeight: 700,
+                  fontSize: "14px",
+                  textTransform: "uppercase",
+                  letterSpacing: "0.08em",
+                  color: "var(--ink-900)",
+                  textDecoration: "underline",
+                  textUnderlineOffset: "4px",
+                }}
+              >
+                See all our books →
+              </a>
+            </div>
           </div>
 
           {/* Book promo image */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={`${BASE}/assets/mere-membership-book.jpg`}
-            alt="Mere Membership by Matthew P. Smith"
+            src={`${BASE}${FEATURED_BOOK.image}`}
+            alt={FEATURED_BOOK.imageAlt}
             style={{
               width: "100%",
               borderRadius: "var(--radius-lg)",

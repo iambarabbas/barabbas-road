@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { FEATURED_BOOK } from "@/data/books";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
@@ -115,7 +116,7 @@ export default function InfoPage() {
           })}
         </div>
 
-        {/* ── Mere Membership book ── */}
+        {/* ── Featured book (newest in data/books.ts) ── */}
         <div
           style={{
             width: "100%",
@@ -126,15 +127,15 @@ export default function InfoPage() {
           }}
         >
           <a
-            href="https://www.amazon.com/Mere-Membership-Belonging-Visible-Through/dp/B0GQ6FQT34/"
+            href={FEATURED_BOOK.amazonUrl}
             target="_blank"
             rel="noopener noreferrer"
             style={{ display: "block", textDecoration: "none" }}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={`${BASE}/assets/mere-membership-book.jpg`}
-              alt="Mere Membership by Matthew P. Smith"
+              src={`${BASE}${FEATURED_BOOK.image}`}
+              alt={FEATURED_BOOK.imageAlt}
               style={{ width: "100%", display: "block" }}
             />
             <div
@@ -149,7 +150,7 @@ export default function InfoPage() {
             >
               <div>
                 <p style={{ color: "var(--white)", fontFamily: "var(--font-display)", fontWeight: 800, fontSize: "16px", margin: "0 0 3px", lineHeight: 1.2 }}>
-                  Mere Membership
+                  {FEATURED_BOOK.title}
                 </p>
                 <p style={{ color: "rgba(255,255,255,.5)", fontSize: "13px", margin: 0, fontFamily: "var(--font-semicond)", fontWeight: 600 }}>
                   New book by Pastor Matt Smith
