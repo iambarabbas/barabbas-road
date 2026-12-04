@@ -355,7 +355,7 @@ export default function ResourcesPage() {
               {FEATURED_BOOK.subtitle}
               {FEATURED_BOOK.series ? <><br />{FEATURED_BOOK.series}</> : null}
             </p>
-            {FEATURED_BOOK.description.map((para) => (
+            {FEATURED_BOOK.summary.map((para) => (
               <p key={para.slice(0, 24)} style={{ fontSize: "17px", lineHeight: 1.75, color: "var(--text-body)", marginBottom: "20px" }}>
                 {para}
               </p>

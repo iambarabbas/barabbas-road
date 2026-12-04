@@ -11,7 +11,11 @@ export type Book = {
   image: string;       // path under /public
   imageAlt: string;
   amazonUrl: string;
-  description: string[]; // one string per paragraph
+  // Full description for /books. Each block is a paragraph, or a short intro
+  // line followed by bullet points. "Label: text" bullets show the label in bold.
+  description: (string | { intro: string; items: string[] })[];
+  // Short version (plain paragraphs) for the featured section on /resources.
+  summary: string[];
   audience?: string;
 };
 
@@ -26,10 +30,24 @@ export const BOOKS: Book[] = [
     imageAlt: "Genesis …So What? by Matthew P. Smith",
     amazonUrl: "https://www.amazon.com/dp/B0HTKRMK56",
     description: [
-      "Creation, the fall, the flood, and Babel — the opening chapters of Genesis are some of the most familiar and most debated pages in the Bible. In Book One of this commentary, Pastor Matt Smith walks through Genesis 1–11 as one connected story and keeps pressing the question every reader eventually asks: so what?",
-      "What do these ancient chapters reveal about God, about us, and about the gospel promised from the very beginning?",
+      "Most studies of Scripture ask What does it say? and How does it apply? Genesis\u2026So What? slows down to ask the question in between: Why is this here, and why is it told this way?",
+      {
+        intro: "Volume 1 walks through Genesis 1\u201311:",
+        items: [
+          "Creation: a world spoken into being and called \u201cvery good\u201d",
+          "The Fall: sin begins with the ear before it reaches the hand",
+          "East of Eden: the first promise of a Redeemer",
+          "The Flood: judgment and grace on the same waters",
+          "Babel: the oldest attempt at unity without God",
+        ],
+      },
+      "On every page, Pastor Matthew P. Smith shows how these opening chapters point forward to Christ, the promised offspring and the Last Adam.",
     ],
-    audience: "Written for pastors, small group leaders, and any Christian who wants to read Genesis with both care and conviction.",
+    summary: [
+      "Most studies of Scripture ask What does it say? and How does it apply? Genesis\u2026So What? slows down to ask the question in between: Why is this here, and why is it told this way?",
+      "On every page, Pastor Matthew P. Smith shows how the opening chapters of Genesis point forward to Christ, the promised offspring and the Last Adam.",
+    ],
+    audience: "For Christians who want to go deeper than a devotional, and for small group leaders, Bible study teachers and pastors.",
   },
   {
     slug: "mere-membership",
@@ -40,6 +58,9 @@ export const BOOKS: Book[] = [
     imageAlt: "Mere Membership by Matthew P. Smith",
     amazonUrl: "https://www.amazon.com/Mere-Membership-Belonging-Visible-Through/dp/B0GQ6FQT34/",
     description: [
+      "What does it actually mean to belong to a local church? In Mere Membership, Pastor Matt Smith argues that Christ already gave His church visible means by which belonging is known — Baptism and the Lord's Table — and that when these ordinances are allowed to function as Scripture intends, membership becomes something lived rather than managed.",
+    ],
+    summary: [
       "What does it actually mean to belong to a local church? In Mere Membership, Pastor Matt Smith argues that Christ already gave His church visible means by which belonging is known — Baptism and the Lord's Table — and that when these ordinances are allowed to function as Scripture intends, membership becomes something lived rather than managed.",
     ],
     audience: "Written for pastors, elders, and thoughtful Christians who sense that something essential has been displaced in the life of the local church.",
