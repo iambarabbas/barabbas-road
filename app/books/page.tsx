@@ -101,12 +101,28 @@ export default function BooksPage() {
                 {book.subtitle}
                 {book.series ? <><br />{book.series}</> : null}
               </p>
-              {book.description.map((para) => (
-                <p key={para.slice(0, 24)} style={{ fontSize: "17px", lineHeight: 1.75, color: "var(--text-body)", marginBottom: "20px" }}>
-                  {para}
-                </p>
-              ))}
-              {book.audience && (
+              {book.description.map((block, j) =>
+                typeof block === "string" ? (
+                  <p key={j} style={{ fontSize: "17px", lineHeight: 1.75, color: "var(--text-body)", marginBottom: "20px" }}>
+                    {block}
+                  </p>
+                ) : (
+                  <div key={j} style={{ marginBottom: "20px" }}>
+                    <p style={{ fontSize: "17px", lineHeight: 1.75, color: "var(--text-body)", margin: "0 0 8px" }}>{block.intro}</p>
+                    <ul style={{ margin: 0, paddingLeft: "22px", fontSize: "16px", lineHeight: 1.7, color: "var(--text-body)" }}>
+                      {block.items.map((item) => {
+                        const k = item.indexOf(": ");
+                        return (
+                          <li key={item} style={{ marginBottom: "4px" }}>
+                            {k > 0 && k < 20 ? <><strong>{item.slice(0, k)}:</strong>{item.slice(k + 1)}</> : item}
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                )
+              )}
+              {book.audience && !book.description.includes(book.audience) && (
                 <p style={{ fontSize: "15px", color: "var(--text-muted)", marginBottom: "28px", lineHeight: 1.65 }}>
                   {book.audience}
                 </p>
