@@ -318,6 +318,68 @@ export default function ResourcesPage() {
         </div>
       </section>
 
+      {/* ── BRC Knowledge CTA ── */}
+      <section style={{ background: "var(--ink-900)", padding: "40px 0" }}>
+        <div
+          className="brc-container"
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            flexWrap: "wrap",
+            gap: "24px",
+          }}
+        >
+          <div>
+            <p
+              style={{
+                fontFamily: "var(--font-semicond)",
+                fontWeight: 700,
+                fontSize: "12px",
+                textTransform: "uppercase",
+                letterSpacing: "0.14em",
+                color: "var(--gold-400)",
+                margin: "0 0 6px",
+              }}
+            >
+              New Study Tool
+            </p>
+            <h2
+              style={{
+                fontSize: "clamp(1.5rem,1rem+2vw,2rem)",
+                margin: "0 0 6px",
+                lineHeight: 1.05,
+                color: "var(--white)",
+              }}
+            >
+              BRC Knowledge
+            </h2>
+            <p style={{ fontSize: "16px", color: "rgba(255,255,255,.7)", margin: 0, lineHeight: 1.6 }}>
+              Ask a question and get answers drawn from our sermons, studies, and podcasts — with links to the source.
+            </p>
+          </div>
+          <a
+            href="/knowledge/"
+            style={{
+              display: "inline-block",
+              background: "var(--gold-400)",
+              color: "var(--ink-900)",
+              fontFamily: "var(--font-display)",
+              fontWeight: 800,
+              fontSize: "15px",
+              letterSpacing: "0.06em",
+              textTransform: "uppercase",
+              padding: "14px 32px",
+              borderRadius: "var(--radius-sm)",
+              textDecoration: "none",
+              flexShrink: 0,
+            }}
+          >
+            Try BRC Knowledge
+          </a>
+        </div>
+      </section>
+
       {/* ── Featured Book (newest in data/books.ts) ── */}
       <section style={{ background: "var(--surface-page)", padding: "var(--section-y) 0", borderBottom: "1px solid var(--border-subtle)" }}>
         <div
