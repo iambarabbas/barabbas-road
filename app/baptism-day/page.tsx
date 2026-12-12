@@ -16,7 +16,7 @@ const TIMELINE: Step[] = [
     text: "Meet Pastor Brett or Trace at the baptismal at the front of the sanctuary. During the baptism you will be asked, “Who is Jesus to you?” Your answer: “My Lord and Savior.”",
   },
   {
-    time: "11:05 AM",
+    time: "11 AM",
     text: "Leave the sanctuary to change into your baptism clothes. Bring a bag for your church clothes so you can change back afterwards. You can return to your seat after you've changed.",
   },
   {
