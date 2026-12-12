@@ -19,6 +19,7 @@ const STATIC_PAGES = [
   { path: "/missions/",                 priority: 0.8, changeFrequency: "monthly" as const },
   { path: "/classes/",                  priority: 0.8, changeFrequency: "monthly" as const },
   { path: "/baptism/",                  priority: 0.8, changeFrequency: "monthly" as const },
+  { path: "/baptism-day/",              priority: 0.7, changeFrequency: "monthly" as const },
   { path: "/blog/",                     priority: 0.8, changeFrequency: "weekly"  as const },
   { path: "/about/church-history/",     priority: 0.7, changeFrequency: "monthly" as const },
   { path: "/about/church-government/",  priority: 0.7, changeFrequency: "monthly" as const },

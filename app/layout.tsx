@@ -18,7 +18,7 @@ const churchSchema = {
       "description":
         "Barabbas Road Church is a Bible-teaching church in Miramar, San Diego committed to the supremacy and sufficiency of Scripture. We preach verse-by-verse through the Bible every Sunday at 10am at 7340 Miramar Rd, San Diego, CA 92126.",
       "url": `${SITE_URL}/`,
-      "telephone": "+16192898987",
+      "telephone": "+18583301223",
       "email": "info@barabbas.com",
       "foundingDate": "2006",
       "address": {

@@ -29,7 +29,7 @@ const GROUPS: Group[] = [
   { id: 7,  name: "Brett's Group",         day: "Monday",    time: "6:30pm",  location: "Church Campus",        lat: 32.8754, lng: -117.1425, full: false, onBreak: false, image: "/assets/life-groups/brett-wheeless.png" },
   { id: 11, name: "Connor's Group",          day: "Wednesday", time: "6:00pm",  location: "Santee",               lat: 32.8384, lng: -116.9739, full: false, onBreak: false, image: "/assets/life-groups/connor.png" },
   { id: 12, name: "Beau's Group",          day: "Wednesday", time: "6:30pm",  location: "University City",      lat: 32.8660, lng: -117.2100, full: false, onBreak: false, image: "/assets/life-groups/beau.png" },
-  { id: 13, name: "Garrett's Group",       day: "Wednesday", time: "6:00pm",  location: "La Mesa",              lat: 32.7678, lng: -117.0231, full: false, onBreak: false, image: "/assets/life-groups/garrett.png" },
+  { id: 13, name: "Garrett's Group",       day: "Wednesday", time: "6:00pm",  location: "La Mesa",              lat: 32.7678, lng: -117.0231, full: true,  onBreak: false, image: "/assets/life-groups/garrett.png" },
   { id: 15, name: "Tyler's Group",         day: "Thursday",  time: "6:00pm",  location: "Church Campus",        lat: 32.8754, lng: -117.1425, full: false, onBreak: false, image: "/assets/life-groups/tyler.jpg" },
   { id: 17, name: "Brandon's Group",       day: "Thursday",  time: "6:30pm",  location: "El Cajon",             lat: 32.7948, lng: -116.9625, full: false, onBreak: false, image: "/assets/life-groups/brandon.png" },
   { id: 8,  name: "Jon's Group",           day: "Thursday",  time: "6:30pm",  location: "Clairemont",           lat: 32.7847, lng: -117.1963, full: false, onBreak: false, note: "2nd & 4th Thursday", image: "/assets/life-groups/jon.png" },
@@ -161,7 +161,7 @@ export default function LifeGroupsMap() {
       if (res.ok) { setSubmitted(true); }
       else { throw new Error(); }
     } catch {
-      alert('Something went wrong. Please try again or call the church at 619.289.8987.');
+      alert('Something went wrong. Please try again or call the church at 858.330.1223.');
     } finally {
       setSubmitting(false);
     }

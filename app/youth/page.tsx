@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Eyebrow } from "@/components/core/Eyebrow";
 import { Button } from "@/components/core/Button";
+import { YouthSignupForm } from "./YouthSignupForm";
 
 export const metadata: Metadata = {
   title: "Youth",
@@ -143,6 +144,34 @@ export default function YouthPage() {
         </div>
       </section>
 
+      {/* ── Email Signup ── */}
+      <section style={{ background: "var(--ink-900)", padding: "var(--section-y) 0" }}>
+        <div
+          className="brc-container brc-welcome"
+          style={{
+            display: "grid",
+            gridTemplateColumns: "1fr 1fr",
+            gap: "clamp(2rem,5vw,5rem)",
+            alignItems: "center",
+          }}
+        >
+          {/* Left: text */}
+          <div>
+            <Eyebrow color="var(--gold-400)" withRule>Stay Connected</Eyebrow>
+            <h2 style={{ color: "var(--white)", fontSize: "clamp(2rem,1.4rem+2.5vw,3rem)", margin: "18px 0 20px", lineHeight: 1 }}>
+              Get Youth Ministry Updates
+            </h2>
+            <p style={{ color: "rgba(255,255,255,.65)", fontSize: "17px", lineHeight: 1.7, margin: 0 }}>
+              Interested in Youth Discuss or Youth Connect? Drop your name and email and Pastor Trace will reach out with dates, details, and everything your family needs to get involved.
+            </p>
+          </div>
+          {/* Right: form */}
+          <div>
+            <YouthSignupForm />
+          </div>
+        </div>
+      </section>
+
       {/* ── Pastor Trace ── */}
       <section style={{ padding: "var(--section-y) 0", background: "var(--surface-card)" }}>
         <div
@@ -165,6 +194,20 @@ export default function YouthPage() {
             alt="Trace Trebilco and family"
             style={{ width: "100%", borderRadius: "var(--radius-lg)", boxShadow: "var(--shadow-md)", aspectRatio: "4/3", objectFit: "cover", objectPosition: "center top" }}
           />
+        </div>
+      </section>
+
+      {/* ── Email Signup ── */}
+      <section style={{ background: "var(--ink-900)", padding: "var(--section-y) 0" }}>
+        <div className="brc-container" style={{ textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center" }}>
+          <Eyebrow color="var(--gold-400)" align="center" withRule>Stay Connected</Eyebrow>
+          <h2 style={{ color: "var(--white)", fontSize: "clamp(2rem,1.4rem+2.5vw,3rem)", margin: "18px 0 16px", lineHeight: 1 }}>
+            Get Youth Ministry Updates
+          </h2>
+          <p style={{ color: "rgba(255,255,255,.65)", fontSize: "18px", maxWidth: "50ch", marginBottom: "40px", lineHeight: 1.6 }}>
+            Interested in Youth Discuss or Youth Connect? Subscribe below and Pastor Trace will reach out with dates, details, and everything your family needs to get involved.
+          </p>
+          <YouthSignupForm />
         </div>
       </section>
 

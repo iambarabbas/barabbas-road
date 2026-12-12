@@ -9,7 +9,7 @@ export function AnnouncementBar() {
       >
         <div style={{ display: "flex", alignItems: "center", gap: "20px" }}>
           <span style={{ display: "flex", alignItems: "center", gap: "7px" }}>
-            <Icon name="phone" size={14} /> 619.289.8987
+            <Icon name="phone" size={14} /> 858.330.1223
           </span>
           <span style={{ opacity: 0.4 }}>|</span>
           <span style={{ display: "flex", alignItems: "center", gap: "7px" }}>

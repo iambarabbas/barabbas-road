@@ -38,7 +38,7 @@ const STAFF: { name: string; title: string; photo: string; bio: string }[] = [
   },
   {
     name: "James Mayer",
-    title: "Director of Video Production",
+    title: "Technical Director",
     photo: `${BASE}/assets/james-mayer.jpg`,
     bio: "James grew up in San Diego and has attended Barabbas Road Church with his family since 2021. He is married to his wife Isabel, and together they have three daughters, Effie, Eleanor, and Evelyn. Outside of BRC, James is a small business owner in San Diego. James is grateful to serve the church by helping the preaching of God's Word reach people beyond the room on Sunday morning.",
   },

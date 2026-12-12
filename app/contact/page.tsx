@@ -5,7 +5,7 @@ import { Icon } from "@/components/Icon";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Get in touch with Barabbas Road Church. Call 619.289.8987, email info@barabbas.com, or visit us at 7340 Miramar Rd, San Diego, CA 92126 every Sunday at 10am.",
+    "Get in touch with Barabbas Road Church. Call 858.330.1223, email info@barabbas.com, or visit us at 7340 Miramar Rd, San Diego, CA 92126 every Sunday at 10am.",
   alternates: { canonical: "https://barabbas.com/contact/" },
 };
 
@@ -13,7 +13,7 @@ const MAP_SRC =
   "https://maps.google.com/maps?q=7340+Miramar+Rd,+San+Diego,+CA+92126&hl=en&z=16&ie=UTF8&iwloc=B&output=embed";
 
 const CONTACTS = [
-  { icon: "phone",  h: "Call Us",        l: "619.289.8987",                    href: "tel:6192898987" },
+  { icon: "phone",  h: "Call Us",        l: "858.330.1223",                    href: "tel:8583301223" },
   { icon: "mapPin", h: "Find Us",        l: "7340 Miramar Rd, San Diego, CA 92126", href: "https://maps.google.com/?q=7340+Miramar+Rd+San+Diego+CA+92126" },
   { icon: "clock",  h: "Sunday Service", l: "Every Sunday at 10:00am",         href: null },
   { icon: "users",  h: "Email Us",       l: "info@barabbas.com",               href: "mailto:info@barabbas.com" },

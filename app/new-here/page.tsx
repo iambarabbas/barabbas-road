@@ -160,7 +160,7 @@ export default function NewHerePage() {
             {[
               { icon: "clock",  label: "Sunday | 10am" },
               { icon: "mapPin", label: "7340 Miramar Rd, San Diego, CA 92126" },
-              { icon: "phone",  label: "619.289.8987" },
+              { icon: "phone",  label: "858.330.1223" },
             ].map((item) => (
               <div key={item.label} style={{ display: "flex", gap: "10px", alignItems: "center", color: "var(--ink-900)" }}>
                 <Icon name={item.icon} size={18} strokeWidth={2} />

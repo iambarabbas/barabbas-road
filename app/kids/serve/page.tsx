@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Eyebrow } from "@/components/core/Eyebrow";
 
 /* ── Supabase ─────────────────────────────────────────────── */
-const FORMSPREE = "https://formspree.io/f/xzdnnqen";
+const FORMSPREE = "https://formspree.io/f/xzerzvdo";
 
 /* ── Shared styles ─────────────────────────────────────────── */
 const inputStyle: React.CSSProperties = {

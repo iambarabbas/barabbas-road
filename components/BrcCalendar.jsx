@@ -7,6 +7,7 @@ const CALENDAR_URL = "https://brc-calendar.brett-c32.workers.dev";
 
 export default function BrcCalendar() {
   const ref = useRef(null);
+  const wrapRef = useRef(null);
   const [src, setSrc] = useState(null);
   const [height, setHeight] = useState(800);
 
@@ -20,19 +21,35 @@ export default function BrcCalendar() {
 
     const onMsg = (e) => {
       if (e.source !== ref.current?.contentWindow) return;
-      if (e.data?.type === "brc-calendar:height") setHeight(e.data.height);
+
+      if (e.data?.type === "brc-calendar:height") {
+        setHeight(e.data.height);
+      }
+
+      // Scroll to top of the calendar whenever the worker signals navigation
+      if (e.data?.type === "brc-calendar:navigate") {
+        const top = wrapRef.current?.getBoundingClientRect().top ?? 0;
+        const offset = top + window.scrollY - 80; // 80px = sticky nav height
+        window.scrollTo({ top: offset, behavior: "smooth" });
+      }
     };
     window.addEventListener("message", onMsg);
     return () => window.removeEventListener("message", onMsg);
   }, []);
 
-  return src ? (
-    <iframe
-      ref={ref}
-      src={src}
-      title="Events calendar"
-      scrolling="no"
-      style={{ width: "100%", height, border: 0, display: "block", background: "transparent" }}
-    />
-  ) : <div style={{ minHeight: 800 }} />;
+  return (
+    <div ref={wrapRef}>
+      {src ? (
+        <iframe
+          ref={ref}
+          src={src}
+          title="Events calendar"
+          scrolling="no"
+          style={{ width: "100%", height, border: 0, display: "block", background: "transparent" }}
+        />
+      ) : (
+        <div style={{ minHeight: 800 }} />
+      )}
+    </div>
+  );
 }

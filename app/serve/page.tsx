@@ -10,6 +10,7 @@ const OPPORTUNITIES = [
   { id: "welcome", label: "Welcome Team", desc: "Greet visitors and members as they arrive on Sunday." },
   { id: "music", label: "Music Team", desc: "Play an instrument or sing on the worship team." },
   { id: "children", label: "Children's Church", desc: "Serve and teach kids during the Sunday service." },
+  { id: "evangelism", label: "Evangelism Team", desc: "Share the gospel and reach people in the community for Christ." },
 ];
 
 const inputStyle: React.CSSProperties = {
