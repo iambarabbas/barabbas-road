@@ -20,7 +20,7 @@ export function AnnouncementBar() {
           {([
             { name: "facebook",  href: "https://www.facebook.com/barabbasroadchurch" },
             { name: "instagram", href: "https://www.instagram.com/barabbasroadchurch/" },
-            { name: "youtube",   href: "https://www.youtube.com/user/BarabbasRoadChurch" },
+            { name: "youtube",   href: "https://www.youtube.com/@barabbasroadchurch" },
           ] as const).map((s) => (
             <a
               key={s.name}

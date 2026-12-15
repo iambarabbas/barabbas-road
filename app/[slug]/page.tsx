@@ -351,6 +351,24 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           className="brc-container"
           style={{ maxWidth: "720px" }}
         >
+          {/* Old posts that mention our former Pacific Beach location get a note with today's address */}
+          {/pacific beach/i.test(content) && post.date < "2020" && (
+            <div
+              role="note"
+              style={{
+                background: "var(--surface-card)",
+                borderLeft: "4px solid var(--gold-400)",
+                borderRadius: "var(--radius-md)",
+                padding: "16px 20px",
+                marginBottom: "32px",
+                fontSize: "15px",
+                color: "var(--text-body)",
+              }}
+            >
+              <strong>Note:</strong> This post is from our archive. We now meet Sundays at 10am at{" "}
+              <Link href="/new-here/">7340 Miramar Rd, San Diego, CA 92126</Link>.
+            </div>
+          )}
           {content.includes("<p") ? (
             <div
               className="post-body"

@@ -20,7 +20,7 @@ const churchSchema = {
       "url": `${SITE_URL}/`,
       "telephone": "+18583301223",
       "email": "info@barabbas.com",
-      "foundingDate": "2006",
+      "foundingDate": "2008",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "7340 Miramar Rd",
@@ -52,7 +52,7 @@ const churchSchema = {
       "sameAs": [
         "https://www.facebook.com/barabbasroadchurch",
         "https://www.instagram.com/barabbasroadchurch/",
-        "https://www.youtube.com/user/BarabbasRoadChurch",
+        "https://www.youtube.com/@barabbasroadchurch",
       ],
       "image": `${SITE_URL}/assets/logolock-black.png`,
       "logo": {
@@ -91,7 +91,7 @@ const churchSchema = {
       "sameAs": [
         "https://www.facebook.com/barabbasroadchurch",
         "https://www.instagram.com/barabbasroadchurch/",
-        "https://www.youtube.com/user/BarabbasRoadChurch",
+        "https://www.youtube.com/@barabbasroadchurch",
       ],
     },
   ],
