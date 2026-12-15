@@ -26,9 +26,9 @@ function Tagline() {
       }}
     >
       {TAGLINE.map(([verb, rest], i) => (
-        <div key={i} style={{ whiteSpace: "nowrap" }}>
-          <span style={{ color: "var(--gold-400)" }}>{verb}</span> {rest}
-        </div>
+        <span key={i} style={{ display: "block", whiteSpace: "nowrap" }}>
+          <span style={{ color: "var(--gold-400)" }}>{verb}</span> {rest}{i < TAGLINE.length - 1 ? " " : ""}
+        </span>
       ))}
     </h1>
   );

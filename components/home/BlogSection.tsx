@@ -5,36 +5,51 @@ import { Card } from "@/components/core/Card";
 import { Icon } from "@/components/Icon";
 import Link from "next/link";
 
-// Real posts from the blog — expository preaching pinned first
-const POSTS = [
-  {
-    slug: "expository-preaching-at-barabbas-road-church-in-san-diego",
-    t: "Expository Preaching at Barabbas Road Church",
-    cat: "Teaching",
-    date: "July 7, 2016",
-    img: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/expository-preaching.jpg`,
-    excerpt:
-      "At Barabbas Road, you'll hear verse-by-verse preaching every Sunday — because the text, not the preacher, sets the agenda.",
-  },
-  {
-    slug: "chatgpt-ai-and-the-christian",
-    t: "ChatGPT, AI, and the Christian: A Biblical Take on Technology",
-    cat: "Culture",
-    date: "March 26, 2025",
-    img: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=900&q=80",
-    excerpt:
-      "How should followers of Christ think about artificial intelligence? Pastor Brett offers a biblical framework for engaging the most disruptive technology of our time.",
-  },
-  {
-    slug: "preaching-punctures-church-in-san-diego",
-    t: "Preaching that Punctures",
-    cat: "Teaching",
-    date: "January 27, 2017",
-    img: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/assets/preaching-punctures.jpg`,
-    excerpt:
-      "Not all preaching is created equal. Why expository preaching cuts to the heart in ways topical sermons rarely do.",
-  },
+import postsData from "@/data/posts.json";
+
+// Always show the three newest posts, so the home page never looks stale.
+// (Genesis posts are skipped because they don't get their own page — see app/[slug]/page.tsx.)
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
+const FALLBACK_IMAGES = [
+  `${BASE}/assets/og-default.jpg`,
+  `${BASE}/assets/expository-preaching.jpg`,
+  `${BASE}/assets/classes-hero.jpg`,
 ];
+
+interface RawPost {
+  slug: string;
+  title: string;
+  date: string;
+  excerpt: string;
+  category: string;
+  content: string;
+}
+
+function formatDate(iso: string) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-US", {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}
+
+const POSTS = (postsData as RawPost[])
+  .filter((p) => p.date && !/^genesis\s/i.test(p.title))
+  .sort((a, b) => b.date.localeCompare(a.date))
+  .slice(0, 3)
+  .map((p, i) => {
+    const firstImg = p.content.match(/<img[^>]+src="([^"]+)"/)?.[1];
+    return {
+      slug: p.slug,
+      t: p.title,
+      cat: p.category,
+      date: formatDate(p.date),
+      img: firstImg || FALLBACK_IMAGES[i % FALLBACK_IMAGES.length],
+      excerpt: p.excerpt,
+    };
+  });
 
 export function BlogSection() {
   return (
