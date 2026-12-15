@@ -174,7 +174,7 @@ export default function NewHerePage() {
       </section>
 
       {/* ── What to Expect ── */}
-      <section style={{ padding: "var(--section-y) 0", background: "var(--surface-page)" }}>
+      <section id="what-to-expect" style={{ padding: "var(--section-y) 0", background: "var(--surface-page)" }}>
         <div className="brc-container">
           <div style={{ maxWidth: "600px", marginBottom: "44px" }}>
             <Eyebrow color="var(--gold-700)" withRule>Your First Sunday</Eyebrow>

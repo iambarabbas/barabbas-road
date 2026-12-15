@@ -23,7 +23,7 @@ export function SiteFooter() {
               {([
                 { name: "facebook",  href: "https://www.facebook.com/barabbasroadchurch" },
                 { name: "instagram", href: "https://www.instagram.com/barabbasroadchurch/" },
-                { name: "youtube",   href: "https://www.youtube.com/user/BarabbasRoadChurch" },
+                { name: "youtube",   href: "https://www.youtube.com/@barabbasroadchurch" },
               ] as const).map((s) => (
                 <a key={s.name} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.name} style={{ color: "var(--gold-400)", display: "flex" }}>
                   <Icon name={s.name} size={20} />

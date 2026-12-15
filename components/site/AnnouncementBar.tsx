@@ -8,9 +8,9 @@ export function AnnouncementBar() {
         style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "40px" }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: "20px" }}>
-          <span style={{ display: "flex", alignItems: "center", gap: "7px" }}>
+          <a href="tel:+18583301223" style={{ display: "flex", alignItems: "center", gap: "7px", color: "inherit", textDecoration: "none" }}>
             <Icon name="phone" size={14} /> 858.330.1223
-          </span>
+          </a>
           <span style={{ opacity: 0.4 }}>|</span>
           <span style={{ display: "flex", alignItems: "center", gap: "7px" }}>
             <Icon name="mapPin" size={14} /> Miramar, San Diego · Sundays @ 10am
@@ -20,7 +20,7 @@ export function AnnouncementBar() {
           {([
             { name: "facebook",  href: "https://www.facebook.com/barabbasroadchurch" },
             { name: "instagram", href: "https://www.instagram.com/barabbasroadchurch/" },
-            { name: "youtube",   href: "https://www.youtube.com/user/BarabbasRoadChurch" },
+            { name: "youtube",   href: "https://www.youtube.com/@barabbasroadchurch" },
           ] as const).map((s) => (
             <a
               key={s.name}

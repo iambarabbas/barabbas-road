@@ -1,6 +1,7 @@
 import { Eyebrow } from "@/components/core/Eyebrow";
 import { Button } from "@/components/core/Button";
 import { Icon } from "@/components/Icon";
+import Link from "next/link";
 
 const MAP_SRC = "https://maps.google.com/maps?q=7340+Miramar+Rd,+San+Diego,+CA+92126&hl=en&z=16&ie=UTF8&iwloc=B&output=embed";
 
@@ -8,7 +9,7 @@ const DETAILS = [
   { icon: "clock",    h: "Sunday Service",   l: "Every Sunday at 10:00am" },
   { icon: "mapPin",   h: "Location",         l: "7340 Miramar Rd, San Diego, CA 92126" },
   { icon: "users",    h: "Kids & Youth",     l: "Programs for every age, all morning" },
-  { icon: "phone",    h: "Get in Touch",     l: "858.330.1223" },
+  { icon: "phone",    h: "Get in Touch",     l: "858.330.1223", href: "tel:+18583301223" },
 ];
 
 export function TimesLocation() {
@@ -54,14 +55,24 @@ export function TimesLocation() {
                   >
                     {d.h}
                   </div>
-                  <div style={{ color: "rgba(255,255,255,.66)", fontSize: "15px", marginTop: "3px" }}>{d.l}</div>
+                  <div style={{ color: "rgba(255,255,255,.66)", fontSize: "15px", marginTop: "3px" }}>
+                    {"href" in d && d.href ? (
+                      <a href={d.href} style={{ color: "inherit", textDecoration: "none" }}>{d.l}</a>
+                    ) : (
+                      d.l
+                    )}
+                  </div>
                 </div>
               </div>
             ))}
           </div>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-            <Button variant="primary">Get Directions</Button>
-            <Button variant="outline-light">What to Expect</Button>
+            <a href="https://maps.app.goo.gl/dHWZsniVGf9q2o5R9" target="_blank" rel="noopener noreferrer">
+              <Button variant="primary">Get Directions</Button>
+            </a>
+            <Link href="/new-here/#what-to-expect">
+              <Button variant="outline-light">What to Expect</Button>
+            </Link>
           </div>
         </div>
 

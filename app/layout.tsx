@@ -20,7 +20,7 @@ const churchSchema = {
       "url": `${SITE_URL}/`,
       "telephone": "+18583301223",
       "email": "info@barabbas.com",
-      "foundingDate": "2006",
+      "foundingDate": "2008",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "7340 Miramar Rd",
@@ -52,8 +52,7 @@ const churchSchema = {
       "sameAs": [
         "https://www.facebook.com/barabbasroadchurch",
         "https://www.instagram.com/barabbasroadchurch/",
-        "https://www.youtube.com/user/BarabbasRoadChurch",
-        "https://www.barabbas.com",
+        "https://www.youtube.com/@barabbasroadchurch",
       ],
       "image": `${SITE_URL}/assets/logolock-black.png`,
       "logo": {
@@ -73,7 +72,6 @@ const churchSchema = {
         "name": "Southern Baptist Convention",
         "sameAs": "https://www.sbc.net",
       },
-      "keywords": "churches in San Diego, church San Diego, Bible church San Diego, expository preaching San Diego, church Miramar San Diego, Sunday service San Diego",
     },
     {
       "@type": "WebSite",
@@ -93,8 +91,7 @@ const churchSchema = {
       "sameAs": [
         "https://www.facebook.com/barabbasroadchurch",
         "https://www.instagram.com/barabbasroadchurch/",
-        "https://www.youtube.com/user/BarabbasRoadChurch",
-        "https://www.barabbas.com",
+        "https://www.youtube.com/@barabbasroadchurch",
       ],
     },
   ],
@@ -107,26 +104,7 @@ export const metadata: Metadata = {
     default: `${CHURCH_NAME} — Bible-Teaching Church in Miramar, San Diego`,
   },
   description:
-    "Barabbas Road Church is a Bible-teaching church in Miramar, San Diego. Join us Sundays at 10am at 7340 Miramar Rd for verse-by-verse expository preaching, Life Groups, and gospel community. One of San Diego's top churches for Biblical teaching.",
-  keywords: [
-    "churches in San Diego",
-    "church San Diego",
-    "Bible church San Diego",
-    "church Miramar San Diego",
-    "expository preaching San Diego",
-    "church near me San Diego",
-    "Christian church San Diego",
-    "evangelical church San Diego",
-    "Sunday service San Diego",
-    "Bible teaching church San Diego",
-    "Southern Baptist church San Diego",
-    "Barabbas Road Church",
-    "Barabbas Road",
-    "San Diego church 10am",
-    "Kearny Mesa church",
-    "life groups San Diego",
-    "small groups San Diego church",
-  ],
+    "Barabbas Road Church is a Bible-teaching church in Miramar, San Diego. Join us Sundays at 10am at 7340 Miramar Rd for verse-by-verse expository preaching, Life Groups, and gospel community.",
   authors: [{ name: CHURCH_NAME, url: SITE_URL }],
   creator: CHURCH_NAME,
   publisher: CHURCH_NAME,
@@ -142,7 +120,7 @@ export const metadata: Metadata = {
       {
         url: "/assets/og-default.jpg",
         width: 1200,
-        height: 630,
+        height: 800,
         alt: "Barabbas Road Church — San Diego",
       },
     ],

@@ -42,7 +42,9 @@ export function VisitBand() {
           <Link href="/new-here">
             <Button variant="primary" size="lg">Plan Your Visit</Button>
           </Link>
-          <Button variant="outline-light" size="lg">Get Directions</Button>
+          <a href="https://maps.app.goo.gl/dHWZsniVGf9q2o5R9" target="_blank" rel="noopener noreferrer">
+            <Button variant="outline-light" size="lg">Get Directions</Button>
+          </a>
         </div>
       </div>
     </section>
