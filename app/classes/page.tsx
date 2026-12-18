@@ -166,6 +166,18 @@ export default function ClassesPage() {
                   </li>
                 ))}
               </ul>
+              <div style={{ marginTop: "32px" }}>
+                <Button
+                  as="a"
+                  href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/resources/inductive-bible-study-guide.pdf`}
+                  download="Inductive-Bible-Study-Guide.pdf"
+                  variant="secondary"
+                  size="md"
+                  iconLeft={<Icon name="download" size={16} strokeWidth={2} />}
+                >
+                  Download the Study Guide (PDF)
+                </Button>
+              </div>
             </div>
           </div>
         </div>
