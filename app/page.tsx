@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ChristmasEveBanner } from "@/components/home/ChristmasEveBanner";
 import { HeroBold }       from "@/components/home/HeroBold";
 import { Pillars }        from "@/components/home/Pillars";
 import { WelcomeSection } from "@/components/home/WelcomeSection";
@@ -32,6 +33,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
+      <ChristmasEveBanner />
       <HeroBold />
       <Pillars />
       <WelcomeSection />
