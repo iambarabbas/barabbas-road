@@ -31,6 +31,7 @@ const STATIC_PAGES = [
   { path: "/livestream/",               priority: 0.7, changeFrequency: "weekly"  as const },
   { path: "/app-download/",            priority: 0.5, changeFrequency: "monthly" as const },
   { path: "/resources/",               priority: 0.8, changeFrequency: "monthly" as const },
+  { path: "/bible-reading-plan/",       priority: 0.8, changeFrequency: "monthly" as const },
   { path: "/books/",                   priority: 0.7, changeFrequency: "monthly" as const },
   { path: "/knowledge/",               priority: 0.6, changeFrequency: "monthly" as const },
   { path: "/podcast/",                  priority: 0.8, changeFrequency: "weekly"  as const },

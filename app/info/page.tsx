@@ -13,6 +13,7 @@ export const metadata: Metadata = {
 const LINKS = [
   { label: "Life Group Signup",    href: "/life-groups",            internal: true  },
   { label: "Want to Serve?",        href: "/serve",                  internal: true  },
+  { label: "Bible Reading Plans",  href: "/bible-reading-plan",     internal: true  },
   { label: "Calendar",             href: "/calendar",               internal: true  },
   { label: "Baptism Signup",       href: "/baptism-signup",         internal: true  },
   { label: "Give",                 href: "/give",                   internal: true  },
