@@ -366,7 +366,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
               }}
             >
               <strong>Note:</strong> This post is from our archive. We now meet Sundays at 10am at{" "}
-              <Link href="/new-here/">7340 Miramar Rd, San Diego, CA 92126</Link>.
+              <Link href="/new-here/">7340 Miramar Rd, Suite 106, San Diego, CA 92126</Link>.
             </div>
           )}
           {content.includes("<p") ? (

@@ -9,7 +9,7 @@ import type { FaqItem } from "@/components/new-here/FaqAccordion";
 export const metadata: Metadata = {
   title: "New Here?",
   description:
-    "New to Barabbas Road Church? Join us Sundays at 10am at 7340 Miramar Rd, San Diego, CA 92126. No dress code, no pressure — just come as you are.",
+    "New to Barabbas Road Church? Join us Sundays at 10am at 7340 Miramar Rd, Suite 106, San Diego, CA 92126. No dress code, no pressure — just come as you are.",
   alternates: { canonical: "https://barabbas.com/new-here/" },
 };
 
@@ -51,7 +51,7 @@ const SERVICE_FAQS: FaqItem[] = [
   },
   {
     q: "Is there parking?",
-    a: "Yes — free on-site parking is available at 7340 Miramar Rd, San Diego, CA 92126. The lot entrance is clearly marked.",
+    a: "Yes — free on-site parking is available at 7340 Miramar Rd, Suite 106, San Diego, CA 92126. The lot entrance is clearly marked.",
   },
 ];
 
@@ -159,7 +159,7 @@ export default function NewHerePage() {
           <div style={{ display: "flex", gap: "clamp(2rem,5vw,5rem)", flexWrap: "wrap", alignItems: "center", justifyContent: "center" }}>
             {[
               { icon: "clock",  label: "Sunday | 10am" },
-              { icon: "mapPin", label: "7340 Miramar Rd, San Diego, CA 92126" },
+              { icon: "mapPin", label: "7340 Miramar Rd, Suite 106, San Diego, CA 92126" },
               { icon: "phone",  label: "858.330.1223" },
             ].map((item) => (
               <div key={item.label} style={{ display: "flex", gap: "10px", alignItems: "center", color: "var(--ink-900)" }}>
@@ -285,7 +285,7 @@ export default function NewHerePage() {
             We&apos;d Love to See You Sunday
           </h2>
           <p style={{ color: "rgba(255,255,255,.65)", fontSize: "18px", maxWidth: "44ch", marginBottom: "28px", lineHeight: 1.6 }}>
-            Join us at 7340 Miramar Rd, San Diego — every Sunday at 10am. No dress code, no pressure. Just come as you are.
+            Join us at 7340 Miramar Rd, Suite 106, San Diego — every Sunday at 10am. No dress code, no pressure. Just come as you are.
           </p>
           <div style={{ display: "flex", gap: "14px", flexWrap: "wrap", justifyContent: "center" }}>
             <a href="https://maps.app.goo.gl/dHWZsniVGf9q2o5R9" target="_blank" rel="noopener noreferrer">

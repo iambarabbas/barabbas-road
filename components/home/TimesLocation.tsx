@@ -7,7 +7,7 @@ const MAP_SRC = "https://maps.google.com/maps?q=7340+Miramar+Rd,+San+Diego,+CA+9
 
 const DETAILS = [
   { icon: "clock",    h: "Sunday Service",   l: "Every Sunday at 10:00am" },
-  { icon: "mapPin",   h: "Location",         l: "7340 Miramar Rd, San Diego, CA 92126" },
+  { icon: "mapPin",   h: "Location",         l: "7340 Miramar Rd, Suite 106, San Diego, CA 92126" },
   { icon: "users",    h: "Kids & Youth",     l: "Programs for every age, all morning" },
   { icon: "phone",    h: "Get in Touch",     l: "858.330.1223", href: "tel:+18583301223" },
 ];

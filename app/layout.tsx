@@ -16,14 +16,14 @@ const churchSchema = {
       "name": CHURCH_NAME,
       "alternateName": "BRC",
       "description":
-        "Barabbas Road Church is a Bible-teaching church in Miramar, San Diego committed to the supremacy and sufficiency of Scripture. We preach verse-by-verse through the Bible every Sunday at 10am at 7340 Miramar Rd, San Diego, CA 92126.",
+        "Barabbas Road Church is a Bible-teaching church in Miramar, San Diego committed to the supremacy and sufficiency of Scripture. We preach verse-by-verse through the Bible every Sunday at 10am at 7340 Miramar Rd, Suite 106, San Diego, CA 92126.",
       "url": `${SITE_URL}/`,
       "telephone": "+18583301223",
       "email": "info@barabbas.com",
       "foundingDate": "2008",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "7340 Miramar Rd",
+        "streetAddress": "7340 Miramar Rd, Suite 106",
         "addressLocality": "San Diego",
         "addressRegion": "CA",
         "postalCode": "92126",
@@ -104,7 +104,7 @@ export const metadata: Metadata = {
     default: `${CHURCH_NAME} — Bible-Teaching Church in Miramar, San Diego`,
   },
   description:
-    "Barabbas Road Church is a Bible-teaching church in Miramar, San Diego. Join us Sundays at 10am at 7340 Miramar Rd for verse-by-verse expository preaching, Life Groups, and gospel community.",
+    "Barabbas Road Church is a Bible-teaching church in Miramar, San Diego. Join us Sundays at 10am at 7340 Miramar Rd, Suite 106 for verse-by-verse expository preaching, Life Groups, and gospel community.",
   authors: [{ name: CHURCH_NAME, url: SITE_URL }],
   creator: CHURCH_NAME,
   publisher: CHURCH_NAME,
@@ -115,7 +115,7 @@ export const metadata: Metadata = {
     siteName: CHURCH_NAME,
     title: `${CHURCH_NAME} — Bible-Teaching Church in San Diego`,
     description:
-      "A Bible-teaching church in Miramar, San Diego. Verse-by-verse preaching every Sunday at 10am. 7340 Miramar Rd, San Diego, CA 92126.",
+      "A Bible-teaching church in Miramar, San Diego. Verse-by-verse preaching every Sunday at 10am. 7340 Miramar Rd, Suite 106, San Diego, CA 92126.",
     images: [
       {
         url: "/assets/og-default.jpg",
@@ -128,7 +128,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `${CHURCH_NAME} — San Diego`,
-    description: "Bible-teaching church in Miramar, San Diego. Sundays at 10am. 7340 Miramar Rd.",
+    description: "Bible-teaching church in Miramar, San Diego. Sundays at 10am. 7340 Miramar Rd, Suite 106.",
     images: ["/assets/og-default.jpg"],
   },
   robots: {

@@ -39,7 +39,7 @@ export function ChristmasEveBanner() {
           </div>
           <div style={{ fontSize: "17px", fontWeight: 600, marginTop: "4px", display: "flex", flexWrap: "wrap", justifyContent: "center", columnGap: "18px" }}>
             <span style={{ display: "inline-block" }}>Thursday, December 24 at 4:00pm</span>
-            <span style={{ display: "inline-block" }}>7340 Miramar Rd, San Diego</span>
+            <span style={{ display: "inline-block" }}>7340 Miramar Rd, Suite 106, San Diego</span>
           </div>
         </div>
         <a

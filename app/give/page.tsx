@@ -61,7 +61,7 @@ const WAYS_TO_GIVE = [
   {
     icon: "calendar" as const,
     h: "Mail a Check",
-    b: "Barabbas Road Church · 7340 Miramar Rd, Suite #106 · San Diego, CA 92126",
+    b: "Barabbas Road Church · 7340 Miramar Rd, Suite 106 · San Diego, CA 92126",
     href: null,
   },
 ];

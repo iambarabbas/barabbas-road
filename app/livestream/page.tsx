@@ -41,7 +41,7 @@ const SCHEDULE = [
     icon: "calendar" as const,
     label: "Sunday Service",
     time: "Sundays · 10:00 AM",
-    note: "7340 Miramar Rd, San Diego, CA 92126",
+    note: "7340 Miramar Rd, Suite 106, San Diego, CA 92126",
   },
   {
     icon: "book" as const,
