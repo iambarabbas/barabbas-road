@@ -16,7 +16,7 @@ export function YouthSignupForm() {
       const res = await fetch('https://formspree.io/f/xzerzvdo', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ name, email, _subject: 'Youth Ministry Email List Signup', _gotcha: honeypot }),
+        body: JSON.stringify({ name, email, _subject: 'Youth Connect Email List Signup', _gotcha: honeypot }),
       });
       if (res.ok) {
         setStatus('success');
@@ -59,7 +59,7 @@ export function YouthSignupForm() {
         <div style={{ fontSize: '40px', marginBottom: '16px' }}>✅</div>
         <p style={{ color: 'var(--white)', fontSize: '20px', fontWeight: 600, marginBottom: '8px' }}>You're on the list!</p>
         <p style={{ color: 'rgba(255,255,255,0.65)', fontSize: '16px' }}>
-          Pastor Trace will be in touch with details about Youth Discuss and Youth Connect.
+          Pastor Trace will be in touch with details about Youth Connect.
         </p>
       </div>
     );
